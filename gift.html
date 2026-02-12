@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>These Are For You</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600;800&display=swap" rel="stylesheet">
+
+<style>
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: url("bcg.jpg") center/cover no-repeat;
+    font-family: 'Poppins', sans-serif;
+    text-align: center;
+    transition: 0.5s ease;
+    overflow: hidden;
+}
+
+/* ===== MAIN CONTAINER ===== */
+.container {
+    max-width: 600px;
+    z-index: 2;
+}
+
+h1 {
+    color: #b3001b;
+    font-family: 'Playfair Display', serif;
+    font-size: 48px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    font-size: 17px;
+    margin-bottom: 30px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+
+.box {
+    border: 6px solid #b3001b;
+    border-radius: 20px;
+    padding: 35px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-size: 50px;
+}
+
+.box:hover {
+    background: #b3001b;
+    color: white;
+    transform: scale(1.05);
+}
+
+/* ===== BACK BUTTON ===== */
+#backBtn {
+    display: none;
+    position: fixed;
+    top: 30px;
+    left: 20px;
+    padding: 6px 15px;
+    border: none;
+    border-radius: 20px;
+    background: #b3001b;
+    color: white;
+    cursor: pointer;
+    font-weight: 600;
+    z-index: 1000;
+}
+
+/* ===== VIDEO SECTION ===== */
+.video-wrapper {
+    position: fixed;
+    inset: 0;
+    display: none;
+    z-index: 1;
+}
+
+.video-wrapper video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Overlay biar lebih romantic */
+.video-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.3);
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>THESE ARE FOR YOU!</h1>
+    <div class="subtitle">I hope you like it. I love you.</div>
+
+    <div class="grid">
+        <div class="box" onclick="window.location.href='video.html'">🎬</div>
+        <div class="box" onclick="openGift('HAPPAY.jpg')">🖼️</div>
+        
+        <div class="box" onclick="window.location.href='text.html'">💌</div>
+        <div class="box" onclick="window.location.href='bts.html'">💖</div>
+    </div>
+</div>
+
+<button id="backBtn" onclick="goBack()">← Back</button>
+
+<!-- VIDEO -->
+<div class="video-wrapper" id="videoWrapper">
+    <video id="valentineVideo" autoplay muted loop playsinline>
+        <source src="video.mp4" type="video/mp4">
+    </video>
+    <div class="video-overlay"></div>
+</div>
+
+<script>
+function openGift(image) {
+    document.body.style.background = "url('" + image + "') center/cover no-repeat";
+    document.querySelector(".container").style.display = "none";
+    document.getElementById("backBtn").style.display = "block";
+}
+
+function openVideo() {
+    document.body.style.background = "black";
+    document.querySelector(".container").style.display = "none";
+    document.getElementById("videoWrapper").style.display = "block";
+    document.getElementById("backBtn").style.display = "block";
+
+    const video = document.getElementById("valentineVideo");
+    video.play();
+}
+
+function goBack() {
+    document.body.style.background = "url('bcg.jpg') center/cover no-repeat";
+    document.querySelector(".container").style.display = "block";
+    document.getElementById("videoWrapper").style.display = "none";
+    document.getElementById("backBtn").style.display = "none";
+
+    const video = document.getElementById("valentineVideo");
+    video.pause();
+    video.currentTime = 0;
+}
+</script>
+
+</body>
+</html>

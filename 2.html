@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hello My Love</title>
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600;800&display=swap" rel="stylesheet">
+
+<style>
+body{
+    margin:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background-image: url("bcg.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    font-family:'Poppins',sans-serif;
+    text-align:center;
+}
+
+.container{
+    position:relative;
+}
+
+.cat{
+    font-size:50px;
+    margin-bottom:10px;
+}
+
+h1{
+    margin:0;
+    font-size:50px;
+    font-weight:800;
+    color:black;
+}
+
+h1 span{
+    color:#e60023;
+}
+
+.subtitle{
+    margin-top:5px;
+    font-size:14px;
+    color:#444;
+}
+
+.buttons{
+    margin-top:25px;
+    display:flex;
+    gap:20px;
+    justify-content:center;
+}
+
+button{
+    padding:12px 28px;
+    border-radius:30px;
+    border:2px solid #e60023;
+    background:white;
+    color:black;
+    font-weight:600;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#e60023;
+    color:white;
+}
+
+#noBtn{
+    position:relative;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <div class="cat">🐱</div>
+    <h1>Hello <br><span>My Love!</span></h1>
+    <div class="subtitle">do you want to see your gift?</div>
+
+    <div class="buttons">
+        <button onclick="showGift()">YES PLEASE</button>
+        <button id="noBtn">NO THANKS</button>
+    </div>
+</div>
+
+<script>
+const noBtn = document.getElementById("noBtn");
+
+noBtn.addEventListener("mouseover", function(){
+    const x = Math.floor(Math.random() * 200) - 100;
+    const y = Math.floor(Math.random() * 200) - 100;
+    noBtn.style.transform = `translate(${x}px, ${y}px)`;
+});
+
+function showGift(){
+    document.body.innerHTML = `
+        <div style="
+            height:100vh;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            flex-direction:column;
+            font-family:Poppins;
+            text-align:center;
+        ">
+            <h1 style="font-size:45px;">🎁 Surprise!!!</h1>
+            <p style="font-size:18px;">I love you more than yesterday ❤️</p>
+        </div>
+    `;
+}
+function showGift(){
+    window.location.href = "gift.html";
+}
+
+</script>
+
+</body>
+</html>

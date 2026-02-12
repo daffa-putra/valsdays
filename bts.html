@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Special Video</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600;800&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    font-family:'Poppins',sans-serif;
+    background:url("bcg.jpg") center/cover no-repeat;
+    padding:20px;
+    text-align:center;
+}
+
+/* VIDEO CONTAINER */
+.video-container{
+    width:100%;
+    max-width:350px; /* ukuran sedang */
+}
+
+.video-container video{
+    width:100%;
+    height:auto;
+    border-radius:20px;
+    box-shadow:0 15px 40px rgba(0,0,0,0.4);
+}
+
+/* TEXT */
+.caption{
+    margin-top:20px;
+    font-size:18px;
+    font-weight:600;
+    color:#b3001b;
+}
+
+/* BACK BUTTON */
+.back-btn{
+    margin-top:25px;
+    padding:8px 20px;
+    border:none;
+    border-radius:25px;
+    background:#b3001b;
+    color:white;
+    cursor:pointer;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.back-btn:hover{
+    background:#8f0015;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+    .video-container{
+        max-width:60%;
+    }
+
+    .caption{
+        font-size:16px;
+    }
+}
+
+@media(max-width:480px){
+    .caption{
+        font-size:14px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="video-container">
+    <video autoplay controls playsinline>
+        <source src="bts.mp4" type="video/mp4">
+    </video>
+</div>
+
+<div class="caption">
+    sayang ini bts yahh aku gatau lagi mau masukin apa jadiny ini, smoga kamu suka yahh i love u sayang
+</div>
+
+<button class="back-btn" onclick="window.location.href='gift.html'">
+    ← Return
+</button>
+
+</body>
+</html>

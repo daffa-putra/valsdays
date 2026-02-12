@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Message For You</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&family=Playfair+Display&display=swap"
+        rel="stylesheet">
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: #111;
+            font-family: 'Poppins', sans-serif;
+            padding: 20px;
+        }
+
+        .letter {
+            width: 100%;
+            max-width: 850px;
+            background: white;
+            padding: 60px 50px;
+            border-radius: 12px;
+            box-shadow: 0 25px 60px rgba(0, 0, 0, 0.5);
+            animation: fadeIn 1.2s ease;
+            position: relative;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .text {
+            font-family: 'Playfair Display', serif;
+            font-size: 18px;
+            line-height: 1.9;
+            color: #333;
+        }
+
+        .footer {
+            margin-top: 50px;
+            border-top: 2px dashed #ccc;
+            padding-top: 25px;
+            text-align: center;
+        }
+
+        .message-title {
+            font-size: 42px;
+            font-weight: 700;
+            color: #b3001b;
+            margin-bottom: 20px;
+        }
+
+        .return-btn {
+            padding: 10px 30px;
+            border: 2px solid #b3001b;
+            border-radius: 30px;
+            background: transparent;
+            color: #b3001b;
+            font-weight: 600;
+            cursor: pointer;
+            transition: 0.3s;
+            font-size: 14px;
+        }
+
+        .return-btn:hover {
+            background: #b3001b;
+            color: white;
+            transform: scale(1.05);
+        }
+
+        /* ================= MOBILE RESPONSIVE ================= */
+
+        @media(max-width:768px) {
+
+            .letter {
+                padding: 35px 25px;
+            }
+
+            .text {
+                font-size: 15px;
+                line-height: 1.8;
+            }
+
+            .message-title {
+                font-size: 28px;
+            }
+
+            .return-btn {
+                padding: 8px 22px;
+                font-size: 13px;
+            }
+        }
+
+        @media(max-width:480px) {
+
+            .letter {
+                padding: 25px 18px;
+            }
+
+            .text {
+                font-size: 14px;
+            }
+
+            .message-title {
+                font-size: 22px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="letter">
+        <div class="text">
+            Halo byy terimakasih untuk semua hal yang udah kamu kasih, aku beruntung bisa kenal sama kamu, banyak hal
+            yang aku belajar dari kamu, jujur banget aku baru kali ini pacaran ngerasain arti feedback selama pacaran
+            saling sama-sama sayang, semoga ini pacaran terakhir aku yahh, dan kita saling jaga kepercayaan kita ya
+            syang aku.
+            <br><br>
+            Semoga ini valentine days pertama dan selamany untuk kita yahh, jangan pernah bosan yaa by buat jalanin ini
+            ya sayang.
+            <br><br>
+            I really" love u, maaf aku cuman bisanya buatin website di vall's day ini yahh, tapi for the next I'll try to
+            do better in the next ya syang.
+            <br><br>
+            — You are truly one of a kind.
+        </div>
+
+        <div class="footer">
+            <div class="message-title">Message for you</div>
+            <button class="return-btn" onclick="goBack()">RETURN</button>
+        </div>
+    </div>
+
+    <script>
+        function goBack() {
+            window.location.href = "gift.html";
+        }
+    </script>
+
+</body>
+
+</html>
